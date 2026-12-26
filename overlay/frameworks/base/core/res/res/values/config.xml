@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default to Dark Mode on first boot for JikkaOS red-and-black AMOLED look -->
+    <integer name="config_defaultNightMode">2</integer>
+</resources>

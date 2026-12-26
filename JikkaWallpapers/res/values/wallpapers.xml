@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="partner_wallpapers" translatable="false">
+        <item>pika_wp_01</item>
+        <item>pika_wp_02</item>
+        <item>pika_wp_03</item>
+        <item>pika_wp_04</item>
+        <item>pika_wp_05</item>
+        <item>pika_wp_06</item>
+        <item>pika_wp_07</item>
+        <item>pika_wp_08</item>
+        <item>pika_wp_09</item>
+        <item>pika_wp_10</item>
+        <item>pika_wp_11</item>
+        <item>pika_wp_12</item>
+        <item>pika_wp_13</item>
+        <item>pika_wp_14</item>
+        <item>pika_wp_15</item>
+        <item>pika_wp_16</item>
+        <item>pika_wp_17</item>
+        <item>pika_wp_18</item>
+        <item>pika_wp_19</item>
+        <item>pika_wp_20</item>
+        <item>pika_wp_21</item>
+        <item>pika_wp_22</item>
+        <item>pika_wp_23</item>
+        <item>pika_wp_24</item>
+        <item>pika_wp_25</item>
+        <item>pika_wp_26</item>
+        <item>pika_wp_27</item>
+        <item>pika_wp_28</item>
+        <item>pika_wp_29</item>
+    </string-array>
+</resources>
