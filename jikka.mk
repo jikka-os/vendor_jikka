@@ -19,5 +19,4 @@ PRODUCT_PACKAGES += \
     BSGGCam
 
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.jikka.version=1.0 \
-    ro.rr.build.variant=gapps
+    ro.jikka.version=1.0
